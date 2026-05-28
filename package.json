@@ -1,0 +1,40 @@
+{
+  "name": "mcp-server-suite",
+  "version": "1.0.0",
+  "description": "Production MCP servers exposing internal systems (DB, Confluence, Jira, code search, calendar) as LLM-callable tools",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean && rm -rf node_modules",
+    "db:start": "node packages/database/dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "database",
+    "postgresql",
+    "confluence",
+    "jira",
+    "calendar",
+    "code-search",
+    "llm",
+    "claude",
+    "ai"
+  ],
+  "author": "Amitesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amiighosh2210/mcp-servers"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
